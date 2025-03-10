@@ -1,6 +1,6 @@
 Welcome to the 2025_03_10_1st wiki!
 
-
+* [[c언어 주요 문법 정리]]
 
 
 ***
